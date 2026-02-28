@@ -283,9 +283,8 @@ exports.createInvestmentCheckout = async (req, res) => {
       payment_method_types: ["card"],
       mode: "payment",
 
-      success_url: `http://localhost:5173/payment-success?session_id={CHECKOUT_SESSION_ID}&proposalId=${proposalId}`,
-      cancel_url: "http://localhost:5173/payment-error",
-      // cancel_url: `${process.env.FRONTEND_URL}/payment-error`,
+      success_url: `https://farm-fund-frondend-code.vercel.app/payment-success?session_id={CHECKOUT_SESSION_ID}&proposalId=${proposalId}`,
+      cancel_url: "https://farm-fund-frondend-code.vercel.app/payment-error",
      
       metadata: {
         proposalId: proposal._id.toString(),
